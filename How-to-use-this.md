@@ -4,7 +4,7 @@ Using this wiki doesn't require any programming – just some git and Github man
 
 ### 1. Fork this repo
 
-Click the **Fork** button on the Github repo.
+Click the **Fork** button on the Github repo..
 
 ### 2. Update the submodule to point at your new wiki
 
