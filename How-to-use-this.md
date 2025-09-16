@@ -4,7 +4,7 @@ Using this wiki doesn't require any programming – just some git and Github man
 
 ### 1. Fork this repo
 
-Click the **Fork** button on the Github repo..
+Click the **Use this template** button and then the **Create a new repository** option on the Github repo.
 
 ### 2. Update the submodule to point at your new wiki
 
@@ -31,11 +31,9 @@ Commit and push the changes:
     git commit -a
     git push origin master
 
-### 4. Enable Github Pages (or use another deployment step)
+### 4. Enable Github Pages 
 
-Github Actions will automatically build and push your wiki to the `gh-pages` branch of your repository.
-
-Go to your repository settings and enable Github Pages, and specify the `gh-pages` branch as the target. After a few minutes, your new site will be available.
+Go to your repository settings and under Pages, specify the Soruce as "Github Actions". After a few minutes, your new site will be available.
 
 ## Editing the content
 
