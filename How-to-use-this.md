@@ -33,7 +33,7 @@ Commit and push the changes:
 
 ### 4. Enable Github Pages 
 
-Go to your repository settings and under Pages, specify the Soruce as "Github Actions". After a few minutes, your new site will be available.
+Go to your repository settings and under Pages, specify the Source as "Github Actions". After a few minutes, your new site will be available.
 
 ## Editing the content
 
